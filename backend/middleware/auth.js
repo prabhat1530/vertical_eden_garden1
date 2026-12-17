@@ -19,7 +19,7 @@ const protect = async (req, res, next) => {
             error: 'Not authorized — no token provided',
         });
     }
-
+console.log('Token received:', token); // Debugging line to log the token
     try {
         // Verify token
         const decoded = jwt.verify(token, process.env.JWT_SECRET);
