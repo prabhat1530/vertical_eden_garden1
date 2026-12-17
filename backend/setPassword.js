@@ -23,5 +23,5 @@ const setPassword = async () => {
         process.exit(1);
     }
 };
-
+console.log('Setting password for pk15sk30@gmail.com...');
 setPassword();
