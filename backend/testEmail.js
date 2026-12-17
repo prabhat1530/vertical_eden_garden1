@@ -23,5 +23,6 @@ const test = async () => {
         console.error('Failed to send email:', err.message);
     }
 };
+console.log('Sending test email...');
 
 test();
