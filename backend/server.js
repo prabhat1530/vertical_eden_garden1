@@ -115,6 +115,7 @@ app.use((err, req, res, next) => {
 // Start Server
 // ─────────────────────────────────────────────
 const PORT = process.env.PORT || 5000;
+console.log(`Starting Vertical Eden Garden API on port ${PORT}...`);
 
 const startServer = async () => {
     // Connect to MongoDB
