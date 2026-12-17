@@ -26,5 +26,6 @@ const makeAdmin = async () => {
         process.exit(1);
     }
 };
+// "hello"
 
 makeAdmin();

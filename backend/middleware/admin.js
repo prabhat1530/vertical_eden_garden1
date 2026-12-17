@@ -11,5 +11,6 @@ const adminOnly = (req, res, next) => {
         error: 'Access denied — admin only.',
     });
 };
+const { protect } = require('./auth');
 
 module.exports = { adminOnly };
