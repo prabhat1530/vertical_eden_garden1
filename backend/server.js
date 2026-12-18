@@ -110,7 +110,7 @@ app.use((err, req, res, next) => {
         error: 'Internal server error',
     });
 });
-
+console.log('Express app initialized');
 // ─────────────────────────────────────────────
 // Start Server
 // ─────────────────────────────────────────────
